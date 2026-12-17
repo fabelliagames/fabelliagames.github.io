@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabellia Games</title>
+<meta name="description" content="Fabellia Games: çocuklar ve aileler için masal tadında oyunlar. Her oyun bir masal.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg:#0d0814; --card:#170f24; --fg:#f6efe2; --muted:#b9a9c9; --accent:#ff8a4c; --accent2:#c86bff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% 0%, #2a1340 0%, var(--bg) 60%); color:var(--fg);
+         font-family: Georgia, "Times New Roman", serif; min-height:100vh; }
+  main { max-width:880px; margin:0 auto; padding:48px 20px 64px; }
+  header { text-align:center; }
+  header img { width:min(520px,100%); height:auto; }
+  .tag { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing:.25em; text-transform:uppercase;
+         color:var(--accent); font-size:14px; margin:8px 0 0; }
+  .lead { text-align:center; font-size:20px; line-height:1.6; color:var(--muted); max-width:60ch; margin:28px auto 40px; }
+  .game { display:flex; gap:24px; align-items:center; background:var(--card); border:1px solid #2c1d40;
+          border-radius:20px; padding:24px; flex-wrap:wrap; }
+  .game img { width:96px; height:96px; border-radius:22px; flex:none; }
+  .game div { flex:1; min-width:220px; }
+  .game h2 { margin:0 0 6px; font-size:26px; }
+  .game p { margin:0 0 14px; color:var(--muted); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.5; }
+  .btn { display:inline-block; background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#1a0d24;
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-weight:700; text-decoration:none;
+         padding:12px 20px; border-radius:999px; }
+  footer { margin-top:48px; text-align:center; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+           color:var(--muted); font-size:14px; line-height:1.9; }
+  footer a { color:var(--fg); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.jpg" alt="Fabellia Games">
+    <p class="tag">Her oyun bir masal · Every game is a fable</p>
+  </header>
+
+  <p class="lead">Fabellia Games, çocuklar ve aileler için masal tadında oyunlar geliştiren bağımsız bir oyun stüdyosudur.<br>
+  Fabellia Games is an independent studio making fairy-tale games for kids and families.</p>
+
+  <section class="game">
+    <img src="icon.png" alt="Pofi">
+    <div>
+      <h2>Pofi: Ayıcık Macera Oyunu</h2>
+      <p>Minik Pofi ile renkli dünyaları keşfet, yavruları kurtar ve mini oyunlarda eğlen.<br>
+      Explore colorful worlds with tiny Pofi, rescue the cubs and play mini-games.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.fabelliagames.pofimacerasi">Google Play</a>
+    </div>
+  </section>
+
+  <footer>
+    İletişim / Contact: fabelliagames@gmail.com<br>
+    <a href="https://fabelliagames.github.io/pofi-gizlilik/">Gizlilik Politikası / Privacy Policy</a><br>
+    © 2026 Fabellia Games
+  </footer>
+</main>
+</body>
+</html>
